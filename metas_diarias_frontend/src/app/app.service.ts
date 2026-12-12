@@ -9,7 +9,7 @@ import { Message } from './types/message';
   providedIn: 'root',
 })
 export class AppService {
-  urlAPI = 'http://localhost:8080/api/v1/item/';
+  urlAPI = 'http://localhost:8081/api/v1/item/';
   httpOptions = {
     headers: new HttpHeaders({
       'Content-Type': 'application/json',
